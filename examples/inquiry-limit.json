@@ -1,0 +1,12 @@
+{
+  "operation": "TRANSFER",
+  "maxInquiriesPerAttempt": 2,
+  "events": [
+    {"attempt": "A", "action": "SEND"},
+    {"attempt": "A", "action": "TIMEOUT"},
+    {"attempt": "A", "action": "INQUIRY_UNKNOWN"},
+    {"attempt": "A", "action": "INQUIRY_UNKNOWN"},
+    {"attempt": "A", "action": "INQUIRY_FAILURE"},
+    {"attempt": "A", "action": "RECORD_FAILURE"}
+  ]
+}

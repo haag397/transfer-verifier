@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<title>بررسی انتقال وجه | Transfer Verifier</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><b dir="ltr"><svg width="26" height="28" viewBox="0 0 26 28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M2 9h20l-6-6m8 16H4l6 6"/></svg> Transfer Verifier</b><span>محیط محلی · بدون اتصال به بانک</span></div></header>
+<main class="wrap">
+<h1>بررسی انتقال وجه</h1>
+<p>رفتار یک مدل را در حالت‌های مختلف بررسی کنید یا رویدادهای یک تراکنش را به ترتیب وقوع وارد کنید.</p>
+<nav><button class="tab active" id="modelTab">بررسی مدل</button><button class="tab" id="eventTab">بررسی رویدادها</button></nav>
+<section>
+<div class="card">
+<div id="modelPanel">
+<label for="model">سناریوی آزمایش</label>
+<select id="model"></select>
+<p id="about"></p>
+<div class="facts"><span>قاعده‌های مدل</span><code id="rules"></code></div>
+</div>
+<div id="eventPanel" hidden>
+<label for="events">رویدادهای یک دستور انتقال یا برگشت</label>
+<p>برای هر تلاش یک نام مثل A وارد کنید. شماره حساب، توکن یا اطلاعات مشتری را وارد نکنید.</p>
+<textarea dir="ltr" spellcheck="false" id="events" rows="11">{
+  "operation": "TRANSFER",
+  "events": [
+    {"attempt":"A","action":"SEND"},
+    {"attempt":"A","action":"TIMEOUT"},
+    {"attempt":"A","action":"INQUIRY_UNKNOWN"},
+    {"attempt":"A","action":"RECORD_FAILURE"}
+  ]
+}</textarea>
+</div>
+<button id="run" disabled>اجرای بررسی</button>
+</div>
+<div class="card result" aria-live="polite">
+<h2 id="status">آمادهٔ بررسی</h2>
+<p id="summary">نتیجه و مراحل نقض احتمالی اینجا نمایش داده می‌شود.</p>
+<div id="steps"></div>
+<details hidden id="details"><summary>مشاهدهٔ JSON</summary><pre dir="ltr" id="json"></pre></details>
+</div>
+</section>
+<footer>نتیجهٔ مدل به فرض‌های آن محدود است. نتیجهٔ رویدادها به کامل بودن ورودی بستگی دارد.</footer>
+</main>
+</body></html>

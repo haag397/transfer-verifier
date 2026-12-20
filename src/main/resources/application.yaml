@@ -1,0 +1,12 @@
+server:
+  address: 127.0.0.1
+  port: 8187
+spring:
+  application:
+    name: transfer-verifier
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+      fail-on-numbers-for-enums: true
+verifier:
+  tlc-jar: ${TLC_JAR:tools/tla2tools.jar}

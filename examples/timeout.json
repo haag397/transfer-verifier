@@ -1,0 +1,9 @@
+{
+  "operation": "TRANSFER",
+  "events": [
+    {"attempt": "A", "action": "SEND"},
+    {"attempt": "A", "action": "TIMEOUT"},
+    {"attempt": "A", "action": "INQUIRY_UNKNOWN"},
+    {"attempt": "A", "action": "RECORD_FAILURE"}
+  ]
+}

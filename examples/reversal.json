@@ -1,0 +1,12 @@
+{
+  "operation": "REVERSAL",
+  "events": [
+    {"attempt": "A", "action": "SEND"},
+    {"attempt": "A", "action": "TIMEOUT"},
+    {"attempt": "A", "action": "BANK_FAILURE"},
+    {"attempt": "A", "action": "RECORD_FAILURE"},
+    {"attempt": "B", "action": "SEND"},
+    {"attempt": "B", "action": "BANK_SUCCESS"},
+    {"attempt": "B", "action": "RECORD_SUCCESS"}
+  ]
+}
